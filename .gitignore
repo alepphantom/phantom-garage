@@ -1,0 +1,7 @@
+# Keep GitHub Pages live website clean & lightweight
+*.pptx
+*.pdf
+report/
+1_PUBLISH_TO_GITHUB.bat
+.DS_Store
+Thumbs.db

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Clutch Spring Set">
+  <defs>
+    <!-- Studio Radial Backdrop matching photo set -->
+    <radialGradient id="studioBg" cx="50%" cy="62%" r="68%">
+      <stop offset="0%" stop-color="#2E2E2E"/>
+      <stop offset="48%" stop-color="#1B1B1B"/>
+      <stop offset="82%" stop-color="#121212"/>
+      <stop offset="100%" stop-color="#0B0B0B"/>
+    </radialGradient>
+
+    <radialGradient id="floorRedGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#F59E0B" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Racing Amber-Gold Powder-Coated Chrome-Silicon Spring Wire (Front Arcs) -->
+    <linearGradient id="springFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#78350F"/>
+      <stop offset="18%" stop-color="#D97706"/>
+      <stop offset="38%" stop-color="#FDE047"/>
+      <stop offset="54%" stop-color="#F59E0B"/>
+      <stop offset="82%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#451A03"/>
+    </linearGradient>
+
+    <!-- Back Coils (Darker recessed shadow inside spring cylinder) -->
+    <linearGradient id="springBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#451A03"/>
+      <stop offset="45%" stop-color="#78350F"/>
+      <stop offset="100%" stop-color="#271002"/>
+    </linearGradient>
+
+    <!-- Ground Flat Machined Steel Top Cap of Spring -->
+    <linearGradient id="groundSteel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6A6A70"/>
+      <stop offset="30%" stop-color="#E4E4EA"/>
+      <stop offset="55%" stop-color="#A6A6AE"/>
+      <stop offset="80%" stop-color="#D4D4DC"/>
+      <stop offset="100%" stop-color="#4A4A50"/>
+    </linearGradient>
+
+    <!-- Dark Gunmetal Center Spring Variant -->
+    <linearGradient id="gunmetalFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#222226"/>
+      <stop offset="22%" stop-color="#64646C"/>
+      <stop offset="40%" stop-color="#B8B8C2"/>
+      <stop offset="58%" stop-color="#56565E"/>
+      <stop offset="85%" stop-color="#26262A"/>
+      <stop offset="100%" stop-color="#141416"/>
+    </linearGradient>
+
+    <linearGradient id="gunmetalBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#121214"/>
+      <stop offset="50%" stop-color="#2C2C30"/>
+      <stop offset="100%" stop-color="#0E0E10"/>
+    </linearGradient>
+
+    <filter id="shadowBlur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="contactShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+
+    <!-- Reusable Upright Racing Coil Spring Symbol (Crimson) -->
+    <g id="coilSpringRed">
+      <!-- Ground Shadow -->
+      <ellipse cx="14" cy="316" rx="76" ry="26" fill="#000000" opacity="0.72" filter="url(#shadowBlur)"/>
+      <ellipse cx="4" cy="308" rx="60" ry="18" fill="#000000" opacity="0.92" filter="url(#contactShadow)"/>
+
+      <!-- Back Helical Coils (drawn behind front coils) -->
+      <g fill="none" stroke="url(#springBack)" stroke-width="23" stroke-linecap="round">
+        <path d="M -52 282 C -52 256, 52 246, 52 266"/>
+        <path d="M -52 230 C -52 204, 52 194, 52 214"/>
+        <path d="M -52 178 C -52 152, 52 142, 52 162"/>
+        <path d="M -52 126 C -52 100, 52 90, 52 110"/>
+        <path d="M -52 74 C -52 48, 52 38, 52 58"/>
+        <path d="M -52 22 C -52 -4, 52 -10, 52 8"/>
+      </g>
+
+      <!-- Ground Steel Flat Top Ring -->
+      <ellipse cx="0" cy="4" rx="52" ry="18" fill="none" stroke="url(#groundSteel)" stroke-width="19"/>
+      <ellipse cx="0" cy="4" rx="43" ry="13" fill="none" stroke="#18181A" stroke-width="3"/>
+
+      <!-- Front Helical Coils -->
+      <g fill="none" stroke="url(#springFront)" stroke-width="24" stroke-linecap="round">
+        <path d="M -52 282 C -52 308, 52 316, 52 292"/>
+        <path d="M -52 230 C -52 256, 52 266, 52 240"/>
+        <path d="M -52 178 C -52 204, 52 214, 52 188"/>
+        <path d="M -52 126 C -52 152, 52 162, 52 136"/>
+        <path d="M -52 74 C -52 100, 52 110, 52 84"/>
+        <path d="M -52 22 C -52 48, 52 58, 52 32"/>
+      </g>
+
+      <!-- Specular Metallic Edge Highlight on Front Coils -->
+      <g fill="none" stroke="#FEF08A" stroke-width="3.2" stroke-linecap="round" opacity="0.65">
+        <path d="M -38 292 C -18 302, 12 304, 30 298"/>
+        <path d="M -38 240 C -18 250, 12 252, 30 246"/>
+        <path d="M -38 188 C -18 198, 12 200, 30 194"/>
+        <path d="M -38 136 C -18 146, 12 148, 30 142"/>
+        <path d="M -38 84 C -18 94, 12 96, 30 90"/>
+        <path d="M -38 32 C -18 42, 12 44, 30 38"/>
+      </g>
+    </g>
+
+    <!-- Gunmetal Variant Coil Spring (for depth contrast in set) -->
+    <g id="coilSpringGunmetal">
+      <ellipse cx="14" cy="316" rx="76" ry="26" fill="#000000" opacity="0.72" filter="url(#shadowBlur)"/>
+      <ellipse cx="4" cy="308" rx="60" ry="18" fill="#000000" opacity="0.92" filter="url(#contactShadow)"/>
+
+      <g fill="none" stroke="url(#gunmetalBack)" stroke-width="23" stroke-linecap="round">
+        <path d="M -52 282 C -52 256, 52 246, 52 266"/>
+        <path d="M -52 230 C -52 204, 52 194, 52 214"/>
+        <path d="M -52 178 C -52 152, 52 142, 52 162"/>
+        <path d="M -52 126 C -52 100, 52 90, 52 110"/>
+        <path d="M -52 74 C -52 48, 52 38, 52 58"/>
+        <path d="M -52 22 C -52 -4, 52 -10, 52 8"/>
+      </g>
+
+      <ellipse cx="0" cy="4" rx="52" ry="18" fill="none" stroke="url(#groundSteel)" stroke-width="19"/>
+      <ellipse cx="0" cy="4" rx="43" ry="13" fill="none" stroke="#141416" stroke-width="3"/>
+
+      <g fill="none" stroke="url(#gunmetalFront)" stroke-width="24" stroke-linecap="round">
+        <path d="M -52 282 C -52 308, 52 316, 52 292"/>
+        <path d="M -52 230 C -52 256, 52 266, 52 240"/>
+        <path d="M -52 178 C -52 204, 52 214, 52 188"/>
+        <path d="M -52 126 C -52 152, 52 162, 52 136"/>
+        <path d="M -52 74 C -52 100, 52 110, 52 84"/>
+        <path d="M -52 22 C -52 48, 52 58, 52 32"/>
+      </g>
+
+      <g fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" opacity="0.45">
+        <path d="M -36 292 C -18 302, 8 304, 24 298"/>
+        <path d="M -36 240 C -18 250, 8 252, 24 246"/>
+        <path d="M -36 188 C -18 198, 8 200, 24 194"/>
+        <path d="M -36 136 C -18 146, 8 148, 24 142"/>
+        <path d="M -36 84 C -18 94, 8 96, 24 90"/>
+        <path d="M -36 32 C -18 42, 8 44, 24 38"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="1000" fill="url(#studioBg)"/>
+  <ellipse cx="500" cy="675" rx="400" ry="135" fill="url(#floorRedGlow)"/>
+
+  <!-- 5-Spring Heavy-Duty Racing Clutch Spring Set in Staggered 3D Studio Arc -->
+  <!-- Back Row (Outer Left & Outer Right — slightly recessed in perspective) -->
+  <use href="#coilSpringRed" transform="translate(222, 336) scale(0.92)"/>
+  <use href="#coilSpringRed" transform="translate(778, 336) scale(0.92)"/>
+
+  <!-- Mid Row (Left-Center & Right-Center) -->
+  <use href="#coilSpringGunmetal" transform="translate(362, 372) scale(0.98)"/>
+  <use href="#coilSpringGunmetal" transform="translate(638, 372) scale(0.98)"/>
+
+  <!-- Foreground Hero Center Spring -->
+  <use href="#coilSpringRed" transform="translate(500, 405) scale(1.06)"/>
+</svg>

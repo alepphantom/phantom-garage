@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" role="img" aria-label="Racing CDI Unit">
+  <defs>
+    <!-- Studio Radial Backdrop matching photo set -->
+    <radialGradient id="studioBg" cx="50%" cy="62%" r="68%">
+      <stop offset="0%" stop-color="#2D2D2D"/>
+      <stop offset="48%" stop-color="#1B1B1B"/>
+      <stop offset="82%" stop-color="#121212"/>
+      <stop offset="100%" stop-color="#0B0B0B"/>
+    </radialGradient>
+
+    <radialGradient id="floorGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#F59E0B" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Matte Black Anodized Top Housing -->
+    <linearGradient id="cdiTop" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#343436"/>
+      <stop offset="35%" stop-color="#212123"/>
+      <stop offset="70%" stop-color="#171719"/>
+      <stop offset="100%" stop-color="#28282B"/>
+    </linearGradient>
+
+    <!-- Recessed Potting Surface -->
+    <linearGradient id="cdiRecess" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#131315"/>
+      <stop offset="50%" stop-color="#1B1B1E"/>
+      <stop offset="100%" stop-color="#0E0E10"/>
+    </linearGradient>
+
+    <!-- Front-Left Extruded Side -->
+    <linearGradient id="cdiSideLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#29292C"/>
+      <stop offset="40%" stop-color="#151517"/>
+      <stop offset="100%" stop-color="#0D0D0F"/>
+    </linearGradient>
+
+    <!-- Front-Right Extruded Side -->
+    <linearGradient id="cdiSideRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111113"/>
+      <stop offset="50%" stop-color="#1D1D20"/>
+      <stop offset="100%" stop-color="#0C0C0E"/>
+    </linearGradient>
+
+    <!-- Racing Amber-Gold Anodized Trim & Bolts -->
+    <linearGradient id="redAnodized" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="38%" stop-color="#F59E0B"/>
+      <stop offset="75%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <!-- Machined Connector Metal Pins -->
+    <linearGradient id="brassPin" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9E7C38"/>
+      <stop offset="45%" stop-color="#F2D184"/>
+      <stop offset="100%" stop-color="#7B5C21"/>
+    </linearGradient>
+
+    <!-- Dark Connector Plastic Shell -->
+    <linearGradient id="plugBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38383C"/>
+      <stop offset="45%" stop-color="#1E1E21"/>
+      <stop offset="100%" stop-color="#101012"/>
+    </linearGradient>
+
+    <!-- Subtle Specular Edge -->
+    <linearGradient id="edgeShine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#A8A8B0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.25"/>
+    </linearGradient>
+
+    <!-- Wiring Loom Sleeving -->
+    <linearGradient id="wireBlack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3D3D40"/>
+      <stop offset="50%" stop-color="#18181A"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </linearGradient>
+
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="tightShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="1000" fill="url(#studioBg)"/>
+  <ellipse cx="495" cy="650" rx="370" ry="155" fill="url(#floorGlow)"/>
+
+  <!-- Ambient Ground Contact Shadows -->
+  <polygon points="155,565 555,755 865,575 465,395" fill="#000000" opacity="0.72" filter="url(#softShadow)"/>
+  <polygon points="175,555 550,735 840,565 465,405" fill="#000000" opacity="0.88" filter="url(#tightShadow)"/>
+
+  <!-- Coiled Braided Wiring Harness Plug Pigtail (Right-Rear) -->
+  <g>
+    <path d="M 675 568 C 755 612, 835 618, 845 555 C 855 492, 760 462, 695 492"
+          fill="none" stroke="#000000" stroke-width="26" opacity="0.55" filter="url(#tightShadow)"/>
+    <!-- Loom Outer Cable -->
+    <path d="M 672 558 C 745 596, 825 604, 836 544 C 846 484, 755 456, 688 486"
+          fill="none" stroke="url(#wireBlack)" stroke-width="18" stroke-linecap="round"/>
+    <!-- Highlight ridge on cable -->
+    <path d="M 676 554 C 746 590, 822 598, 832 541 C 841 486, 756 461, 692 489"
+          fill="none" stroke="#5E5E64" stroke-width="3" stroke-linecap="round" opacity="0.45"/>
+    <!-- Secondary Gold Trace Wire -->
+    <path d="M 664 565 C 736 608, 836 620, 850 552 C 862 492, 772 458, 702 484"
+          fill="none" stroke="#D97706" stroke-width="4.5" stroke-linecap="round" opacity="0.88"/>
+    <!-- Secondary White/Grey Trace Wire -->
+    <path d="M 658 571 C 728 614, 842 628, 856 558"
+          fill="none" stroke="#7A7A80" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+  </g>
+
+  <!-- Main CDI Module 3D Isometric Body -->
+  <!-- Coordinates: Top quad -> Back(495,285), Right(795,435), Front(535,585), Left(235,435) -->
+  <!-- Depth extrusion: dy = +112 -->
+
+  <!-- Left-Front Wall -->
+  <polygon points="235,435 535,585 535,697 235,547" fill="url(#cdiSideLeft)" stroke="#303034" stroke-width="1.5"/>
+
+  <!-- Right-Front Wall -->
+  <polygon points="535,585 795,435 795,547 535,697" fill="url(#cdiSideRight)" stroke="#242428" stroke-width="1.5"/>
+
+  <!-- Side Cooling Louvers (Right Wall) -->
+  <g opacity="0.85">
+    <polygon points="575,588 612,566 612,580 575,602" fill="#0A0A0C"/>
+    <polygon points="624,559 661,537 661,551 624,573" fill="#0A0A0C"/>
+    <polygon points="673,530 710,508 710,522 673,544" fill="#0A0A0C"/>
+    <polygon points="722,501 759,479 759,493 722,515" fill="#0A0A0C"/>
+    <!-- Subtle edge catch on louvers -->
+    <line x1="575" y1="602" x2="612" y2="580" stroke="#45454A" stroke-width="1"/>
+    <line x1="624" y1="573" x2="661" y2="551" stroke="#45454A" stroke-width="1"/>
+    <line x1="673" y1="544" x2="710" y2="522" stroke="#45454A" stroke-width="1"/>
+    <line x1="722" y1="515" x2="759" y2="493" stroke="#45454A" stroke-width="1"/>
+  </g>
+
+  <!-- Gold Anodized Perimeter Accent Stripe (Left & Right walls) -->
+  <polygon points="235,519 535,669 535,681 235,531" fill="url(#redAnodized)"/>
+  <polygon points="535,669 795,519 795,531 535,681" fill="#92400E"/>
+
+  <!-- Top Bevel Plate -->
+  <polygon points="495,285 795,435 535,585 235,435" fill="url(#cdiTop)" stroke="url(#edgeShine)" stroke-width="2.2"/>
+
+  <!-- Inner Milled Chamfer Frame -->
+  <polygon points="495,305 762,438 535,568 268,435" fill="url(#cdiRecess)" stroke="#39393E" stroke-width="1.4"/>
+
+  <!-- CNC Machined Thermal Grooves on Top Deck -->
+  <g stroke-linecap="round">
+    <line x1="468" y1="340" x2="690" y2="451" stroke="#0B0B0D" stroke-width="10"/>
+    <line x1="468" y1="345" x2="690" y2="456" stroke="#343438" stroke-width="1.5" opacity="0.7"/>
+
+    <line x1="436" y1="358" x2="658" y2="469" stroke="#0B0B0D" stroke-width="10"/>
+    <line x1="436" y1="363" x2="658" y2="474" stroke="#343438" stroke-width="1.5" opacity="0.7"/>
+
+    <line x1="404" y1="376" x2="626" y2="487" stroke="#0B0B0D" stroke-width="10"/>
+    <line x1="404" y1="381" x2="626" y2="492" stroke="#343438" stroke-width="1.5" opacity="0.7"/>
+
+    <line x1="372" y1="394" x2="594" y2="505" stroke="#0B0B0D" stroke-width="10"/>
+    <line x1="372" y1="399" x2="594" y2="510" stroke="#343438" stroke-width="1.5" opacity="0.7"/>
+
+    <line x1="340" y1="412" x2="562" y2="523" stroke="#0B0B0D" stroke-width="10"/>
+    <line x1="340" y1="417" x2="562" y2="528" stroke="#343438" stroke-width="1.5" opacity="0.7"/>
+  </g>
+
+  <!-- Anodized Gold Precision Bar Inlay on Top Surface -->
+  <polygon points="315,431 535,541 552,531 332,421" fill="url(#redAnodized)"/>
+  <line x1="318" y1="430" x2="536" y2="539" stroke="#FDE68A" stroke-width="1.2" opacity="0.72"/>
+
+  <!-- 4 Anodized Gold Hex Socket Cap Corner Bolts -->
+  <g>
+    <!-- Back Corner -->
+    <ellipse cx="495" cy="316" rx="14" ry="8.5" fill="#0B0B0C"/>
+    <ellipse cx="495" cy="314" rx="12" ry="7.2" fill="url(#redAnodized)" stroke="#FDE68A" stroke-width="0.9"/>
+    <polygon points="495,310 500,312.5 500,315.5 495,318 490,315.5 490,312.5" fill="#18181A"/>
+
+    <!-- Right Corner -->
+    <ellipse cx="748" cy="438" rx="14" ry="8.5" fill="#0B0B0C"/>
+    <ellipse cx="748" cy="436" rx="12" ry="7.2" fill="url(#redAnodized)" stroke="#FDE68A" stroke-width="0.9"/>
+    <polygon points="748,432 753,434.5 753,437.5 748,440 743,437.5 743,434.5" fill="#18181A"/>
+
+    <!-- Front Corner -->
+    <ellipse cx="535" cy="556" rx="14" ry="8.5" fill="#0B0B0C"/>
+    <ellipse cx="535" cy="554" rx="12" ry="7.2" fill="url(#redAnodized)" stroke="#FDE68A" stroke-width="0.9"/>
+    <polygon points="535,550 540,552.5 540,555.5 535,558 530,555.5 530,552.5" fill="#18181A"/>
+
+    <!-- Left Corner -->
+    <ellipse cx="282" cy="435" rx="14" ry="8.5" fill="#0B0B0C"/>
+    <ellipse cx="282" cy="433" rx="12" ry="7.2" fill="url(#redAnodized)" stroke="#FDE68A" stroke-width="0.9"/>
+    <polygon points="282,429 287,431.5 287,434.5 282,437 277,434.5 277,431.5" fill="#18181A"/>
+  </g>
+
+  <!-- Waterproof 6-Pin Automotive Socket Protruding from Front-Left Face -->
+  <g>
+    <!-- Socket Outer Shroud -->
+    <polygon points="292,502 428,570 428,638 292,570" fill="url(#plugBody)" stroke="#48484D" stroke-width="1.6"/>
+    <!-- Socket Top Flange -->
+    <polygon points="292,502 332,479 468,547 428,570" fill="#2F2F33" stroke="#525258" stroke-width="1.2"/>
+    <!-- Locking Tab on Top -->
+    <polygon points="355,499 375,488 405,503 385,514" fill="#3B3B40" stroke="#62626A" stroke-width="1"/>
+    <!-- Deep Cavity -->
+    <polygon points="304,516 416,572 416,624 304,568" fill="#09090B" stroke="#252528" stroke-width="1.2"/>
+    <!-- Gold Waterproof Silicone Gasket Ring inside Cavity -->
+    <polygon points="308,520 412,572 412,620 308,568" fill="none" stroke="#F59E0B" stroke-width="2.6" opacity="0.85"/>
+    <!-- 6 Precision Brass Male Blade Pins (2 rows x 3 cols) -->
+    <g>
+      <!-- Top Row -->
+      <rect x="323" y="541" width="9" height="16" rx="1.5" transform="skewY(26)" fill="url(#brassPin)"/>
+      <rect x="353" y="541" width="9" height="16" rx="1.5" transform="skewY(26)" fill="url(#brassPin)"/>
+      <rect x="383" y="541" width="9" height="16" rx="1.5" transform="skewY(26)" fill="url(#brassPin)"/>
+      <!-- Bottom Row -->
+      <rect x="323" y="566" width="9" height="16" rx="1.5" transform="skewY(26)" fill="url(#brassPin)"/>
+      <rect x="353" y="566" width="9" height="16" rx="1.5" transform="skewY(26)" fill="url(#brassPin)"/>
+      <rect x="383" y="566" width="9" height="16" rx="1.5" transform="skewY(26)" fill="url(#brassPin)"/>
+    </g>
+  </g>
+
+  <!-- Subtle LED Status Indicator Dot (Diagnostic LED) -->
+  <circle cx="515" cy="522" r="4.5" fill="#F59E0B"/>
+  <circle cx="515" cy="522" r="9" fill="#F59E0B" opacity="0.28"/>
+</svg>
