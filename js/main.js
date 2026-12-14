@@ -490,6 +490,13 @@
     }
 
     document.title = `${product.name} — PHANTOM GARAGE`;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.setAttribute(
+        'content',
+        `${product.name} (RM${product.price.toFixed(2)}) — ${product.shortDesc} Compatible with ${product.compatibleModels.join(', ')}.`
+      );
+    }
 
     if (crumbCat) {
       crumbCat.textContent = product.categoryName;

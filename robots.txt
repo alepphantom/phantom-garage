@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alepphantom.github.io/phantom-garage/sitemap.xml
